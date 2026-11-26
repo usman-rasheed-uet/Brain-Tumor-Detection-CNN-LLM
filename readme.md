@@ -48,5 +48,4 @@ Due to GitHub file size limits, the heavy datasets and the trained model are hos
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/YourUsername/brain-tumor-ai.git
-cd brain-tumor-ai
+git clone https://github.com/usman-rasheed-uet/brain-tumor-ai.git
